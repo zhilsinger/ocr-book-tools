@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# Tesseract
+.tesseract/usr/share/tesseract-ocr/
+
+# Output
+output/
+input/*.pdf
+!input/.gitkeep
+
+# Node
+node_modules/
+.next/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
